@@ -18,17 +18,9 @@ Use this project to progressively learn:
 
 - Python
 - SQL and PostgreSQL
-- Linux
-- Networking
-- Security
 - Git and GitHub
 - Docker
 - AWS
-- Terraform
-- Ansible
-- Jenkins and CI/CD
-- Kubernetes
-- AI and ML
 
 
 ## Project 1 scope — Foundation
