@@ -4,13 +4,13 @@ An independent data analytics project using SQL and PostgreSQL to examine patter
 
 ## Project status
 
-**Stage:** Project setup and data exploration
+Stage: Project setup and data exploration
 
 The initial analysis will use the existing PostgreSQL tables:
 
-- `new_llcs`
-- `closed_llcs`
-- `total_llcs`
+- new_llcs
+- closed_llcs
+- total_llcs
 
 The analysis will first establish what the dataset measures, its coverage, definitions, provenance and limitations before drawing conclusions.
 
@@ -36,8 +36,8 @@ Project-specific SQL scripts, documentation and approved outputs will be kept in
 
 ## Planned contents
 
-- `sql/` — numbered, reproducible SQL scripts
-- `docs/` — data dictionary, methodology and project notes
-- `results/` — approved tables, charts and analytical outputs
+- sql/ — numbered, reproducible SQL scripts
+- docs/ — data dictionary, methodology and project notes
+- results/ — approved tables, charts and analytical outputs
 
 These folders will be added as the work progresses.
