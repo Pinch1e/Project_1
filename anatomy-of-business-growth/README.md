@@ -63,5 +63,3 @@ These figures should not automatically be treated as complete national coverage 
 - `sql/` — numbered, reproducible SQL scripts
 - `docs/` — data dictionary, methodology and project notes as they develop
 - `results/` — approved tables, charts and analytical outputs as they are produced
-
-The existing **Project Foxes** work at the repository root remains separate and unchanged.
