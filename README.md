@@ -1,20 +1,7 @@
-# Project Foxes — Context
+# The Anatomy of Business Growth
 
-Goal:
-Build a football club financial intelligence platform.
+This repository is dedicated to **The Anatomy of Business Growth**, a practical data analytics project exploring business formation, closures, business population and business density across economies and years.
 
-Business question:
-Evaluate Leicester City from an investor/financial perspective.
+The project is currently focused on PostgreSQL and SQL-based data exploration.
 
-Technology roadmap:
-Python
-PostgreSQL
-Linux
-Git
-Docker
-AWS
-Terraform
-Ansible
-Jenkins
-Kubernetes
-AI
+See the [project folder](anatomy-of-business-growth/) for the project overview and SQL scripts.
