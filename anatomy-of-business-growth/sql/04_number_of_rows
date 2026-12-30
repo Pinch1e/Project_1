@@ -1,0 +1,18 @@
+SELECT
+    'NEW_LLCS' AS "TABLE_NAME",
+    COUNT(*) AS "ALL_ROWS"
+FROM new_llcs
+ 
+UNION ALL
+ 
+SELECT
+    'CLOSED_LLCS' AS "TABLE_NAME",
+    COUNT(*) AS "ALL_ROWS"
+FROM closed_llcs
+ 
+UNION ALL
+ 
+SELECT
+    'TOTAL_LLCS' AS "TABLE_NAME",
+    COUNT(*) AS "ALL_ROWS"
+FROM total_llcs;
